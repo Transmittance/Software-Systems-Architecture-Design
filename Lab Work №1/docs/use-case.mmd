@@ -1,0 +1,42 @@
+usecase-beta
+direction LR
+
+actor Editor("SH-01 Редактор")
+actor Publisher("SH-02 Издатель")
+actor Reader("SH-03 Читатель")
+actor Mail("SH-04 Сервис рассылок")
+actor Admin("SH-05 Администратор")
+
+systemBoundary cms["Система управления контентом"]
+  UC01("UC-01 [FR-02] Создать и править статью")
+  UC02("UC-02 [FR-03] Отправить на проверку")
+  UC03("UC-03 [FR-04] Одобрить или отклонить")
+  UC04("UC-04 [FR-05] Опубликовать")
+  UC05("UC-05 [FR-06] Проверить SEO-поля")
+  UC06("UC-06 [FR-07] Читать статьи")
+  UC07("UC-07 [FR-08] Подписаться на рассылку")
+  UC08("UC-08 [FR-09] Выдать или отозвать права")
+  UC09("UC-09 [FR-10] Удалить материал")
+  UC10("UC-10 [FR-04] Указать причину отклонения")
+  UC11("UC-11 [FR-05] Выбрать дату публикации")
+  UC12("UC-12 [FR-02] Добавить перевод")
+  UC13("UC-13 [FR-07] Получить статьи по API")
+  UC14("UC-14 [FR-08] Передать адрес во внешний сервис")
+end
+
+Editor -- UC01
+Editor -- UC02
+Publisher -- UC03
+Publisher -- UC04
+Reader -- UC06
+Reader -- UC07
+Admin -- UC08
+Admin -- UC09
+UC14 -- Mail
+
+UC04 ..> : include UC05
+UC06 ..> : include UC13
+UC07 ..> : include UC14
+UC10 ..> : extend UC03
+UC11 ..> : extend UC04
+UC12 ..> : extend UC01
