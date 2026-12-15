@@ -1,0 +1,599 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="FV1x6RG1Q-m-yEIHJNaZ">
+    <mxGraphModel dx="14725" dy="6050" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object placeholders="1" c4Name="Редактор" c4Type="Person" c4Description="Сотрудник издателя: пишет и правит статьи" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-1">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="-5360" y="-1040" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Издатель" c4Type="Person" c4Description="Проверяет, одобряет и публикует статьи" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-5">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="-5420" y="-820" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Администратор платформы" c4Type="Person" c4Description="Управляет правами, удаляет материалы" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-6">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="-5390" y="-540" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Система управления контентом" c4Type="System" c4Description="Хранит статьи (и любой другой контент), ведёт проверку и публикацию, отдаёт опубликованный контент" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-7">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-4980" y="-750" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сайт издателя" c4Type="Software System" c4Description="Показывает статьи читателям" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-9">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-4570" y="-570" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис рассылок" c4Type="Software System" c4Description="Принимает адреса подписчиков и рассылает письма" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-10">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-4580" y="-910" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Читатель" c4Type="Person" c4Description="Читает статьи, подписывается на рассылку" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-11">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="-4190" y="-830" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS" c4Description="Создаёт и правит статьи,&#xa;отправляет на проверку" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-12">
+          <mxCell edge="1" parent="1" source="Ml32zMJ1h9tvw7BdxI8r-1" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;curveGeometry=1;curved=1;" target="Ml32zMJ1h9tvw7BdxI8r-7">
+            <mxGeometry relative="1" width="240" x="-0.1914" y="12" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-5070" y="-920" as="sourcePoint" />
+              <mxPoint x="-4830" y="-920" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTP" c4Description="Одобряет, отклоняет&#xa;и публикует статьи" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-13">
+          <mxCell edge="1" parent="1" source="Ml32zMJ1h9tvw7BdxI8r-5" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;curveGeometry=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="Ml32zMJ1h9tvw7BdxI8r-7">
+            <mxGeometry relative="1" width="240" x="-0.0216" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-5100" y="-620" as="sourcePoint" />
+              <mxPoint x="-4860" y="-620" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS" c4Description="Выдаёт права,&#xa;удаляет материалы" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-16">
+          <mxCell edge="1" parent="1" source="Ml32zMJ1h9tvw7BdxI8r-6" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;curveGeometry=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="Ml32zMJ1h9tvw7BdxI8r-7">
+            <mxGeometry relative="1" width="240" x="-0.1379" y="4" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-5100" y="-620" as="sourcePoint" />
+              <mxPoint x="-4860" y="-620" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS/REST" c4Description="Передаёт адреса&#xa;подписчиков" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-17">
+          <mxCell edge="1" parent="1" source="Ml32zMJ1h9tvw7BdxI8r-7" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;curveGeometry=1;curved=1;" target="Ml32zMJ1h9tvw7BdxI8r-10">
+            <mxGeometry relative="1" width="240" x="0.0397" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-4690" y="-640" as="sourcePoint" />
+              <mxPoint x="-4450" y="-640" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="SMTP" c4Description="Отправляет письма&#xa;с новыми статьями" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-18">
+          <mxCell edge="1" parent="1" source="Ml32zMJ1h9tvw7BdxI8r-10" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;curveGeometry=1;curved=1;" target="Ml32zMJ1h9tvw7BdxI8r-11">
+            <mxGeometry relative="1" width="240" x="0.0586" y="-2" as="geometry">
+              <mxPoint y="-1" as="offset" />
+              <mxPoint x="-4710" y="-710" as="sourcePoint" />
+              <mxPoint x="-4470" y="-710" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTP" c4Description="Читает статьи,&#xa;оставляет email" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-19">
+          <mxCell edge="1" parent="1" source="Ml32zMJ1h9tvw7BdxI8r-11" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;curveGeometry=1;curved=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="Ml32zMJ1h9tvw7BdxI8r-9">
+            <mxGeometry relative="1" width="240" x="-0.182" y="5" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-4710" y="-710" as="sourcePoint" />
+              <mxPoint x="-4470" y="-710" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS/REST, JSON" c4Description="Запрашивает опубликованные статьи,&#xa;передаёт email подписчика" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="Ml32zMJ1h9tvw7BdxI8r-20">
+          <mxCell edge="1" parent="1" source="Ml32zMJ1h9tvw7BdxI8r-9" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curveGeometry=1;curved=1;entryPerimeter=0;" target="Ml32zMJ1h9tvw7BdxI8r-7">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="-4710" y="-710" as="sourcePoint" />
+              <mxPoint x="-4470" y="-710" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Система управления контентом" c4Type="SystemScopeBoundary" c4Application="System" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="l2_bnd">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=5;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=top;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;connectable=0;recursiveResize=0;pointerEvents=0;absoluteArcSize=1;" vertex="1">
+            <mxGeometry height="1020" width="880" x="-3525" y="-1080" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Редактор" c4Type="External Person" c4Description="Сотрудник издателя: пишет и правит статьи" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="l2_ed">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="-3825" y="-1030" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Издатель" c4Type="External Person" c4Description="Проверяет, одобряет и публикует статьи" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="l2_pb">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="-3825" y="-780" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Администратор платформы" c4Type="Person" c4Description="Управляет правами, удаляет материалы" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="l2_ad">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="-3825" y="-530" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Читатель" c4Type="External Person" c4Description="Читает статьи, подписывается на рассылку" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="l2_rd">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="-2015" y="-1090" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сайт издателя" c4Type="External System" c4Description="Показывает статьи читателям" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="l2_site">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-2535" y="-840" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Воркер публикации" c4Type="Container" c4Technology="Node.js 22 / Payload Jobs" c4Description="Публикует статьи по расписанию и сбрасывает кэш" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="l2_worker">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="140" width="240" x="-3205" y="-230" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="CMS: админка и API" c4Type="Container" c4Technology="Node.js 22 / Next.js 15 + Payload CMS v3" c4Description="Проверка прав, статьи, переводы, проверка и публикация" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="l2_app">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="140" width="240" x="-3215" y="-870" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="База данных" c4Type="Database" c4Technology="MongoDB" c4Description="Статьи, издатели, права" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="l2_db">
+          <mxCell parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1">
+            <mxGeometry height="120" width="240" x="-3485" y="-540" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Кэш" c4Type="Cache" c4Technology="Redis" c4Description="Кэш статей, лимит подписок" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="l2_cache">
+          <mxCell parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1">
+            <mxGeometry height="120" width="240" x="-3205" y="-560" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Хранилище файлов" c4Type="Object Storage" c4Technology="S3" c4Description="Картинки и файлы статей" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="l2_files">
+          <mxCell parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1">
+            <mxGeometry height="120" width="240" x="-2905" y="-560" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Внешний сервис аутентификации" c4Type="External System" c4Description="Выдаёт и проверяет токены" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="l2_auth">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-2495" y="-560" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис рассылок" c4Type="External System" c4Description="Принимает адреса подписчиков и рассылает письма" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="l2_mail">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-2585" y="-1060" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS" c4Description="Пишет статьи,&#xa;отправляет на проверку" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="l2_r1">
+          <mxCell edge="1" parent="1" source="l2_ed" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="l2_app">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS" c4Description="Одобряет, отклоняет&#xa;и публикует статьи" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="l2_r2">
+          <mxCell edge="1" parent="1" source="l2_pb" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="l2_app">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS" c4Description="Выдаёт права,&#xa;удаляет материалы" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="l2_r3">
+          <mxCell edge="1" parent="1" source="l2_ad" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="l2_app">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS" c4Description="Читает статьи, оставляет email" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="l2_r4">
+          <mxCell edge="1" parent="1" source="l2_rd" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="l2_site">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS/REST, JSON" c4Description="Запрашивает опубликованные статьи,&#xa;передаёт email подписчика" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="l2_r5">
+          <mxCell edge="1" parent="1" source="l2_site" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="l2_app">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="MongoDB wire protocol, TCP" c4Description="Читает и пишет статьи и права" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="l2_r6">
+          <mxCell edge="1" parent="1" source="l2_app" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="l2_db">
+            <mxGeometry relative="1" x="0.323" y="7" as="geometry">
+              <mxPoint x="-1" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="Redis RESP, TCP" c4Description="Кэш статей, счётчик подписок" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="l2_r7">
+          <mxCell edge="1" parent="1" source="l2_app" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="l2_cache">
+            <mxGeometry relative="1" x="-0.0608" y="-5" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS, S3 API" c4Description="Сохраняет и читает файлы" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="l2_r8">
+          <mxCell edge="1" parent="1" source="l2_app" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="l2_files">
+            <mxGeometry relative="1" x="0.3157" y="-11" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS/REST" c4Description="Проверяет токен пользователя" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="l2_r9">
+          <mxCell edge="1" parent="1" source="l2_app" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="l2_auth">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS/REST" c4Description="Передаёт адреса подписчиков" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="l2_r10">
+          <mxCell edge="1" parent="1" source="l2_app" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="l2_mail">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="MongoDB wire protocol, TCP" c4Description="Находит и публикует статьи&#xa;по расписанию" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="l2_r12">
+          <mxCell edge="1" parent="1" source="l2_worker" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="l2_db">
+            <mxGeometry relative="1" x="-0.1122" y="7" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="Redis RESP, TCP" c4Description="Сбрасывает кэш статей" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="l2_r13">
+          <mxCell edge="1" parent="1" source="l2_worker" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="l2_cache">
+            <mxGeometry relative="1" x="0.5238" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="SMTP" c4Description="Отправляет письма с новыми статьями" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="l2_r11">
+          <mxCell edge="1" parent="1" source="l2_mail" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="l2_rd">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Внешний сервис аутентификации" c4Type="External System" c4Description="Выдаёт и проверяет токены" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="v2nx0Dg2kyCNs8KWaKgj-8">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="-4980" y="-360" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTP,REST" c4Description="Проверяет токен пользователя" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;&lt;/div&gt;" id="v2nx0Dg2kyCNs8KWaKgj-9">
+          <mxCell edge="1" parent="1" source="Ml32zMJ1h9tvw7BdxI8r-7" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="v2nx0Dg2kyCNs8KWaKgj-8">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="-4950" y="-470" as="sourcePoint" />
+              <mxPoint x="-4710" y="-470" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-2" parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=3;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=top;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;connectable=0;recursiveResize=0;pointerEvents=0;absoluteArcSize=1;" value="&lt;b&gt;CMS: админка и API&lt;/b&gt;&lt;br&gt;[Container: Node.js 22 / Next.js 15 + Payload CMS v3]" vertex="1">
+          <mxGeometry height="1320" width="1280" x="-1170" y="-1100" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-3" parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" value="&lt;b&gt;Пользователи админки&lt;/b&gt;&lt;br&gt;[External Person]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Редактор, издатель, администратор платформы&lt;/font&gt;" vertex="1">
+          <mxGeometry height="180" width="200" x="-1560" y="-680" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сайт издателя&lt;/b&gt;&lt;br&gt;[External System]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Показывает статьи читателям&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="-1530" y="-250" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Контроллер API&lt;/b&gt;&lt;br&gt;[Component: Next.js 15 route handlers + Payload REST]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Принимает запросы админки и сайта. FR-02..FR-05, FR-07, FR-09, FR-10&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="-1090" y="-610" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сервис проверки токена&lt;/b&gt;&lt;br&gt;[Component: Payload auth strategy, TypeScript]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Определяет пользователя, роль и издателя из токена. FR-01&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="-1100" y="-960" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сервис контроля доступа&lt;/b&gt;&lt;br&gt;[Component: Payload access control + multi-tenant plugin]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Отдаёт только данные своего издателя. FR-01, FR-09, FR-10 (NFR-01)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="-630" y="-1070" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сервис публикации&lt;/b&gt;&lt;br&gt;[Component: Payload collection hooks, TypeScript]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Отправка на проверку, одобрение или отклонение с причиной, публикация сразу или по расписанию. FR-03, FR-04, FR-05&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="-660" y="-430" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Адаптер хранилища файлов&lt;/b&gt;&lt;br&gt;[Component: Payload storage adapter (S3)]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Сохраняет картинки и файлы статей. FR-02&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="-240" y="-980" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сервис кэширования&lt;/b&gt;&lt;br&gt;[Component: Redis client, TypeScript]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Кэш опубликованных статей и счётчик запросов подписки. FR-07, FR-08 (NFR-02)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="-820" y="-210" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сервис событий публикации&lt;/b&gt;&lt;br&gt;[Component: In-process event emitter, TypeScript]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Публикует событие «статья опубликована» внутри процесса. FR-05, FR-07&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="-300" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сервис подписки на рассылку&lt;/b&gt;&lt;br&gt;[Component: Next.js route handler + HTTP client]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Ограничивает число запросов и передаёт email. FR-08&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="-1110" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сервис проверки SEO&lt;/b&gt;&lt;br&gt;[Component: TypeScript validation]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Заголовок до 60 знаков, описание 150-160. FR-06&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="-230" y="-190" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Модель статей&lt;/b&gt;&lt;br&gt;[Component: Payload collection config]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Статья, переводы, статусы, издатель. FR-02, FR-04, FR-05&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="-230" y="-505" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Репозиторий статей&lt;/b&gt;&lt;br&gt;[Component: Payload Local API + MongoDB adapter]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Читает и пишет статьи, права, издателей. FR-02..FR-05, FR-07, FR-10&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="-240" y="-780" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Внешний сервис аутентификации&lt;/b&gt;&lt;br&gt;[External System]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Выдаёт и проверяет токены&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="-1590" y="-950" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-17" parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" value="&lt;b&gt;База данных&lt;/b&gt;&lt;br&gt;[Database: MongoDB]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Статьи, издатели, права&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="310" y="-610" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-18" parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" value="&lt;b&gt;Кэш&lt;/b&gt;&lt;br&gt;[Cache: Redis]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Кэш статей, лимит подписок&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="-600" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сервис рассылок&lt;/b&gt;&lt;br&gt;[External System]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Принимает адреса подписчиков&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="-1100" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-20" parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" value="&lt;b&gt;Хранилище файлов&lt;/b&gt;&lt;br&gt;[Object Storage: S3 (RustFS в разработке)]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Картинки и файлы статей&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="320" y="-1030" as="geometry" />
+        </mxCell>
+        <object label="&lt;b&gt;Работает со статьями&#xa;и правами&lt;/b&gt;&lt;br&gt;[HTTPS]" id="LuXT7xQSz3CdPwyiycHK-21">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-3" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;" target="LuXT7xQSz3CdPwyiycHK-5">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-1250" y="-710" as="sourcePoint" />
+              <mxPoint x="-1130" y="-475" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Запрашивает статьи,&#xa;передаёт email&lt;/b&gt;&lt;br&gt;[HTTPS/REST, JSON]" id="LuXT7xQSz3CdPwyiycHK-22">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-4" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-5">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-1210" y="-320" as="sourcePoint" />
+              <mxPoint x="-1130" y="-475" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Определяет пользователя&#xa;и издателя&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-23">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-5" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-6">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-870" y="-475" as="sourcePoint" />
+              <mxPoint x="-770" y="-995" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Проверяет права&#xa;на каждый запрос&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-24">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-5" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-7">
+            <mxGeometry relative="1" x="0.1652" y="-1" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-870" y="-475" as="sourcePoint" />
+              <mxPoint x="-770" y="-815" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Отправка на проверку,&#xa;одобрение, публикация&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-25">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-5" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-8">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-870" y="-475" as="sourcePoint" />
+              <mxPoint x="-770" y="-635" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Читает опубликованные&#xa;статьи из кэша&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-26">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-5" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-10">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-870" y="-475" as="sourcePoint" />
+              <mxPoint x="-770" y="-275" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-27" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-5" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-15" value="&lt;b&gt;Читает, правит и удаляет статьи&lt;/b&gt;&lt;br&gt;[in-process call]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-870" y="-475" as="sourcePoint" />
+            <mxPoint x="-410" y="-455" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-28" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-5" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-9" value="&lt;b&gt;Сохраняет файлы статьи&lt;/b&gt;&lt;br&gt;[in-process call]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-870" y="-475" as="sourcePoint" />
+            <mxPoint x="-770" y="-455" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-29" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-5" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-12" value="&lt;b&gt;Передаёт email подписчика&lt;/b&gt;&lt;br&gt;[in-process call]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-870" y="-475" as="sourcePoint" />
+            <mxPoint x="-770" y="-95" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="&lt;b&gt;Проверяет SEO&#xa;перед публикацией&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-30">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-8" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-13">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-510" y="-635" as="sourcePoint" />
+              <mxPoint x="-410" y="-815" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-31" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-13" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-14" value="&lt;b&gt;Проверяет SEO-поля статьи&lt;/b&gt;&lt;br&gt;[in-process call]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-280" y="-750" as="sourcePoint" />
+            <mxPoint x="-280" y="-700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-32" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-14" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-15" value="&lt;b&gt;Задаёт схему хранения&lt;/b&gt;&lt;br&gt;[in-process call]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-280" y="-570" as="sourcePoint" />
+            <mxPoint x="-280" y="-520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="&lt;b&gt;Добавляет в запрос&#xa;фильтр по издателю&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-33">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-7" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-15">
+            <mxGeometry relative="1" x="-0.4474" y="5" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-510" y="-815" as="sourcePoint" />
+              <mxPoint x="-410" y="-455" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-34" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-8" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-15" value="&lt;b&gt;Сохраняет новый статус статьи&lt;/b&gt;&lt;br&gt;[in-process call]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-510" y="-635" as="sourcePoint" />
+            <mxPoint x="-410" y="-455" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="&lt;b&gt;Сообщает &quot;статья&#xa;опубликована&quot;&lt;/b&gt;&lt;br&gt;[publish (in-process)]" id="LuXT7xQSz3CdPwyiycHK-35">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-8" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-11">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-510" y="-635" as="sourcePoint" />
+              <mxPoint x="-410" y="-275" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-36" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-11" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-10" value="&lt;b&gt;Сбрасывает кэш статей&lt;/b&gt;&lt;br&gt;[in-process call]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-410" y="-275" as="sourcePoint" />
+            <mxPoint x="-510" y="-275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-37" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-12" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-10" value="&lt;b&gt;Считает запросы подписчика&lt;/b&gt;&lt;br&gt;[in-process call]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-640" y="-160" as="sourcePoint" />
+            <mxPoint x="-640" y="-210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="&lt;b&gt;Проверяет токен&#xa;пользователя&lt;/b&gt;&lt;br&gt;[HTTPS/REST]" id="LuXT7xQSz3CdPwyiycHK-38">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-6" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-16">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-510" y="-995" as="sourcePoint" />
+              <mxPoint x="210" y="-1000" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Читает и пишет&#xa;данные&lt;/b&gt;&lt;br&gt;[MongoDB wire&#xa;protocol, TCP]" id="LuXT7xQSz3CdPwyiycHK-39">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-15" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-17">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-150" y="-455" as="sourcePoint" />
+              <mxPoint x="210" y="-470" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-40" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-10" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-18" value="&lt;b&gt;Хранит кэш и счётчики&lt;/b&gt;&lt;br&gt;[Redis RESP, TCP]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-510" y="-275" as="sourcePoint" />
+            <mxPoint x="210" y="-290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="&lt;b&gt;Передаёт адреса&#xa;подписчиков&lt;/b&gt;&lt;br&gt;[HTTPS/REST]" id="LuXT7xQSz3CdPwyiycHK-41">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-12" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-19">
+            <mxGeometry relative="1" x="0.1765" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-510" y="-95" as="sourcePoint" />
+              <mxPoint x="210" y="-110" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-42" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-9" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-20" value="&lt;b&gt;Сохраняет и читает файлы&lt;/b&gt;&lt;br&gt;[HTTPS, S3 API]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-510" y="-455" as="sourcePoint" />
+            <mxPoint x="210" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="&lt;b&gt;Передаёт роль и&#xa;издателя пользователя&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-45">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-6" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="LuXT7xQSz3CdPwyiycHK-7">
+            <mxGeometry relative="1" x="0.0027" y="11" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-648" y="-970" as="sourcePoint" />
+              <mxPoint x="-400" y="-1260" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-67" parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=3;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=top;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;connectable=0;recursiveResize=0;pointerEvents=0;absoluteArcSize=1;" value="&lt;b&gt;Воркер публикации&lt;/b&gt;&lt;br&gt;[Container: Node.js 22 / Payload Jobs]" vertex="1">
+          <mxGeometry height="750" width="1520" x="1060" y="-1060" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-68" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Планировщик задач&lt;/b&gt;&lt;br&gt;[Component: Payload Jobs scheduler, cron]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Запускает поиск статей к публикации по расписанию. FR-05&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="1090" y="-700" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-69" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сервис поиска готовых статей&lt;/b&gt;&lt;br&gt;[Component: TypeScript job handler]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Находит одобренные статьи с наступившей датой публикации. FR-05&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="1330" y="-1035" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сервис публикации&lt;/b&gt;&lt;br&gt;[Component: TypeScript job handler]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Публикует статью и сообщает результат. FR-05&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="1750" y="-815" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-71" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сервис проверки SEO&lt;/b&gt;&lt;br&gt;[Component: TypeScript validation]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Перед публикацией проверяет заголовок и описание. FR-06&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="2260" y="-815" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-72" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сервис сброса кэша&lt;/b&gt;&lt;br&gt;[Component: Redis client, TypeScript]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Удаляет устаревшие статьи из кэша. FR-07 (NFR-02)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="2080" y="-1035" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-73" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" value="&lt;b&gt;Сервис обработки ошибок&lt;/b&gt;&lt;br&gt;[Component: TypeScript, retry policy]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Запоминает неудачу и назначает повторную попытку. FR-05 (NFR-03)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="260" x="2190" y="-480" as="geometry" />
+        </mxCell>
+        <object label="&lt;b&gt;Сервис работы с базой данных&lt;/b&gt;&lt;br&gt;[Component: Payload Local API + MongoDB adapter]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Читает и обновляет статьи. FR-05&lt;/font&gt;" id="LuXT7xQSz3CdPwyiycHK-74">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="130" width="260" x="1460" y="-480" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-75" parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" value="&lt;b&gt;База данных&lt;/b&gt;&lt;br&gt;[Database: MongoDB]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Статьи, издатели, права&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="730" y="-470" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-76" parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" value="&lt;b&gt;Кэш&lt;/b&gt;&lt;br&gt;[Cache: Redis]&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Кэш статей, лимит подписок&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="2630" y="-1030" as="geometry" />
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-77" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-68" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-69" value="&lt;b&gt;Запускает поиск&lt;/b&gt;&lt;br&gt;[in-process call]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1350" y="-735" as="sourcePoint" />
+            <mxPoint x="1710" y="-735" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="&lt;b&gt;Запрашивает статьи&#xa;с наступившей датой&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-78">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-69" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-74">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="1710" y="-735" as="sourcePoint" />
+              <mxPoint x="1710" y="-555" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Передаёт найденные&#xa;статьи&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-79">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-69" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-70">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="1710" y="-735" as="sourcePoint" />
+              <mxPoint x="2070" y="-735" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Проверяет SEO&#xa;перед публикацией&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-80">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-70" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-71">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="2070" y="-735" as="sourcePoint" />
+              <mxPoint x="2430" y="-735" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Сохраняет статус&#xa;&quot;опубликована&quot;&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-81">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-70" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-74">
+            <mxGeometry relative="1" x="0.0152" y="2" as="geometry">
+              <mxPoint y="-1" as="offset" />
+              <mxPoint x="2070" y="-735" as="sourcePoint" />
+              <mxPoint x="1710" y="-555" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Просит сбросить&#xa;кэш статей&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-82">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-70" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-72">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="2070" y="-735" as="sourcePoint" />
+              <mxPoint x="2070" y="-915" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object label="&lt;b&gt;Сообщает об&#xa;ошибке публикации&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-83">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-70" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-73">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="2070" y="-735" as="sourcePoint" />
+              <mxPoint x="2070" y="-555" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-84" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-71" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-73" value="&lt;b&gt;Передаёт причину отказа&lt;/b&gt;&lt;br&gt;[in-process call]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2430" y="-735" as="sourcePoint" />
+            <mxPoint x="2070" y="-555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object label="&lt;b&gt;Записывает ошибку&#xa;и время повтора&lt;/b&gt;&lt;br&gt;[in-process call]" id="LuXT7xQSz3CdPwyiycHK-85">
+          <mxCell edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-73" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-74">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="2070" y="-555" as="sourcePoint" />
+              <mxPoint x="1710" y="-555" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-86" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-72" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-76" value="&lt;b&gt;Сбрасывает кэш статей&lt;/b&gt;&lt;br&gt;[Redis RESP, TCP]">
+          <mxGeometry relative="1" x="-0.1034" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="2070" y="-915" as="sourcePoint" />
+            <mxPoint x="2780" y="-915" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LuXT7xQSz3CdPwyiycHK-87" edge="1" parent="1" source="LuXT7xQSz3CdPwyiycHK-74" style="endArrow=blockThin;html=1;fontSize=14;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LuXT7xQSz3CdPwyiycHK-75" value="&lt;b&gt;Читает и обновляет статьи&lt;/b&gt;&lt;br&gt;[MongoDB wire protocol, TCP]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1710" y="-555" as="sourcePoint" />
+            <mxPoint x="1020" y="-555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
